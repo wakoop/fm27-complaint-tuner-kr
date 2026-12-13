@@ -77,3 +77,5 @@ FM27 엔진은 리그컵에서 로테이션으로 쉬게 한 주전, 부상에�
 ## 지우기
 
 게임을 끄고 `(게임 폴더)\BepInEx\plugins\FM27PlaytimeRules` 폴더를 지웁니다. 기록이 든 `(게임 폴더)\BepInEx\FM27PlaytimeRules` 폴더도 지워도 됩니다.
+
+> ☕ 모드가 마음에 드셨다면 후원해 주세요: [크티](https://ctee.kr/place/motta) · [투네이션](https://toon.at/donate/motta) (후원하지 않아도 모든 기능은 무료입니다)
