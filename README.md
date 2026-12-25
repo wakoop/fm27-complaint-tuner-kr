@@ -6,7 +6,7 @@ FM27 엔진은 리그컵에서 로테이션으로 쉬게 한 주전, 부상에�
 
 **받기:** [Releases](https://github.com/wakoop/fm27-complaint-tuner-kr/releases/latest) 에서 `MOTTA-FM27-ComplaintTuner-v<버전>-beta.zip`
 
-아래 설정 창 그림은 0.3.3의 화면입니다. **0.4.0부터 설정 창의 배치와 기능 이름이 바뀌어서 지금 화면과 다릅니다.**
+아래 설정 창 그림은 0.4.0의 화면이고, 숫자는 처음 값입니다.
 
 ![설정 창](docs/preview-1.png)
 
