@@ -1,16 +1,16 @@
 name: Complaint Tuner 버그 제보
-description: 컵 경기·부상 복귀·재계약 조르기 줄이기·휴식 기능, 설정 창, 게임 튕김, 설치 문제를 제보합니다.
+description: 출전 불만과 재계약 요구, 대표팀 관련 걱정, 설정 창, 실행 또는 설치 문제를 알려 주세요.
 title: "[버그] "
 body:
   - type: markdown
     attributes:
       value: |
-        (게임 폴더)\BepInEx\LogOutput.log 를 함께 올려 주세요. GitHub는 첨부하는 순간 공개로 올라가므로, 파일 안에 이름·폴더 경로가 있으면 먼저 가려 주세요.
+        첨부한 파일은 공개됩니다. 올리기 전에 내용을 확인하고 개인 정보는 가려 주세요. 세이브 파일과 전체 게임 로그는 올리지 마세요.
   - type: input
     id: mod-version
     attributes:
       label: 모드 버전
-      description: "예: v0.1.0 (설정 창 머리 막대에 표시)"
+      description: "예: v0.4.1 (설정 창 머리 막대에 표시)"
     validations:
       required: true
   - type: dropdown
@@ -30,6 +30,11 @@ body:
       description: 게임 메인 메뉴나 설정에 표시되는 버전
     validations:
       required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 운영체제와 BepInEx 버전
+      placeholder: Windows 11, BepInEx 6 be.788
   - type: textarea
     id: engine-mods
     attributes:
@@ -43,10 +48,13 @@ body:
       label: 어디에서 생긴 문제인가요?
       options:
         - 게임이 튕김(꺼짐)
-        - 컵 경기 봐주기
-        - 부상 복귀 봐주기
-        - 재계약 조르기 줄이기
-        - 휴식 중 봐주기
+        - 컵 경기
+        - 부상 복귀
+        - 재계약 요구
+        - 훈련 휴식
+        - 징계 복귀
+        - 빡빡한 일정
+        - 대표팀 출전 요구 차단
         - 설정 창(안 열림, 화면 깨짐, 클릭 안 됨)
         - 기능이 '게임 업데이트로 꺼짐'으로 나옴
         - 설치·업데이트
@@ -56,14 +64,14 @@ body:
   - type: textarea
     id: behavior
     attributes:
-      label: 생긴 일과 기대한 동작
-      description: 게임 안 날짜, 선수 이름, 대회를 같이 적어 주시면 기록에서 찾기 쉽습니다.
+      label: 재현 순서와 예상한 결과, 실제 결과
+      description: 게임 날짜와 설정을 적어 주세요. 대표팀 걱정은 켜기 전부터 있었는지 켠 뒤에 생겼는지도 알려 주세요.
     validations:
       required: true
   - type: textarea
     id: attachments
     attributes:
-      label: 스크린샷과 LogOutput.log
-      description: 이 칸에 끌어다 놓아 주세요.
+      label: 스크린샷과 진단 ZIP
+      description: 설치에 실패했다면 설치를 시도한 폴더에서 Diagnostics.cmd를 실행하세요. 도구가 없다면 최신 ZIP을 풀어 쓰세요. 생성된 ZIP과 화면을 직접 확인한 뒤 이 칸에 첨부해 주세요.
     validations:
       required: false
